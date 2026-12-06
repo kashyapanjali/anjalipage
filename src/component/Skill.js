@@ -62,7 +62,7 @@ function Skill() {
 
   if (loading) {
     return (
-      <div className="skills">
+      <div className="skills page-section">
         <Loader message="Loading skills..." />
       </div>
     );
@@ -70,22 +70,23 @@ function Skill() {
 
   if (error) {
     return (
-      <div className="skills">
+      <div className="skills page-section">
         <Loader variant="error" message={error} />
       </div>
     );
   }
 
   return (
-    <div className="skills">
-      <div className="skills-hero">
-        <div>
-          <h1 className="skills-title">Technical Skills</h1>
-          <p className="skills-subtitle">
-            A balanced mix of frontend craft, backend architecture, data engines,
-            and the tools that keep delivery fast and reliable.
-          </p>
-        </div>
+    <section className="skills page-section">
+      <div className="section-header">
+        <p className="section-tag">Capabilities</p>
+        <h1 className="section-title">
+          Technical <span className="gradient-text">Skills</span>
+        </h1>
+        <p className="section-subtitle">
+          A balanced mix of frontend craft, backend architecture, data engines,
+          and the tools that keep delivery fast and reliable.
+        </p>
       </div>
 
       <div className="skills-grid">
@@ -114,7 +115,7 @@ function Skill() {
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 }
 

@@ -9,10 +9,37 @@
 		<meta name="theme-color" content="#000000" />
 		<meta
 			name="description"
-			content="Web site created using create-react-app" />
+			content="Anjali Kashyap — Full Stack & Mobile App Developer Portfolio" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+			rel="stylesheet"
+		/>
 		<link rel="apple-touch-icon" href="%PUBLIC_URL%/favicon-32x32.png" />
 		<link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
 		<title>Anjali-Portfolio</title>
+		<script>
+			(function () {
+				try {
+					var saved = localStorage.getItem("portfolio-theme");
+					var prefersLight =
+						window.matchMedia &&
+						window.matchMedia("(prefers-color-scheme: light)").matches;
+					var theme =
+						saved === "light" || saved === "dark"
+							? saved
+							: prefersLight
+								? "light"
+								: "dark";
+					document.documentElement.setAttribute("data-theme", theme);
+					var meta = document.querySelector('meta[name="theme-color"]');
+					if (meta) {
+						meta.setAttribute("content", theme === "light" ? "#ffffff" : "#000000");
+					}
+				} catch (e) {}
+			})();
+		</script>
 	</head>
 	<body>
 		<noscript>You need to enable JavaScript to run this app.</noscript>

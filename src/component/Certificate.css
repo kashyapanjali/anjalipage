@@ -1,66 +1,54 @@
 /** @format */
 
-.certificate-page {
-	min-height: calc(100vh - 80px);
-	padding: 80px 12%;
-	background: radial-gradient(circle at top, #171734 0%, #030308 60%);
-	font-family: "Arial", sans-serif;
-	color: #f5f6ff;
-}
-
-.certificate-hero {
-	text-align: center;
-	margin-bottom: 40px;
-}
-
-.certificate-title {
-	font-size: 44px;
-	margin: 0;
-}
-
-.certificate-subtitle {
-	max-width: 620px;
-	margin: 12px auto 0;
-	color: #aeb5d6;
-	line-height: 1.6;
-}
-
 .certificate-grid {
 	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
 	gap: 24px;
 }
 
 .certificate-card {
-	background: rgba(8, 10, 24, 0.9);
-	border: 1px solid rgba(255, 255, 255, 0.07);
-	border-radius: 20px;
-	padding: 24px;
-	box-shadow: 0 24px 40px rgba(2, 5, 16, 0.6);
+	background: var(--surface);
+	border: 1px solid var(--border-subtle);
+	border-radius: var(--radius-lg);
+	padding: 26px;
+	backdrop-filter: blur(14px);
+	box-shadow: var(--shadow-card);
+	transition: transform 0.25s ease, border-color 0.25s ease,
+		background 0.25s ease;
+}
+
+.certificate-card:hover {
+	transform: translateY(-4px);
+	background: var(--surface-hover);
+	border-color: var(--border-glow);
 }
 
 .certificate-card-head {
 	display: flex;
 	align-items: center;
-	gap: 12px;
-	margin-bottom: 16px;
+	gap: 14px;
+	margin-bottom: 18px;
 }
 
 .certificate-card h2 {
 	margin: 0;
-	font-size: 21px;
-	color: #fff;
+	font-size: 20px;
+	color: var(--text-primary);
 }
 
 .certificate-badge {
 	width: 42px;
 	height: 42px;
+	flex-shrink: 0;
 	border-radius: 14px;
-	background: linear-gradient(135deg, #f97794, #623aa2);
+	background: var(--badge-bg);
+	border: 1px solid var(--badge-border);
 	display: inline-flex;
 	align-items: center;
 	justify-content: center;
-	font-weight: bold;
+	font-weight: 700;
+	font-family: var(--font-mono);
+	color: var(--badge-text);
 }
 
 .certificate-card ul {
@@ -73,12 +61,19 @@
 }
 
 .certificate-card li a {
-	display: inline-flex;
+	display: flex;
 	align-items: center;
-	gap: 6px;
+	justify-content: space-between;
+	padding: 10px 14px;
+	border-radius: 12px;
+	background: var(--surface-pill);
+	border: 1px solid var(--border-subtle);
 	text-decoration: none;
-	color: #8db4ff;
+	color: var(--link-color);
+	font-size: 14px;
 	font-weight: 600;
+	transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease,
+		transform 0.2s ease;
 }
 
 .certificate-card li a::after {
@@ -87,21 +82,14 @@
 }
 
 .certificate-card li a:hover {
-	color: #cde0ff;
+	background: var(--surface-pill-hover);
+	border-color: var(--border-glow);
+	color: var(--link-hover);
+	transform: translateX(2px);
 }
 
 .empty-state {
 	margin: 0;
-	color: #8a8fb1;
+	color: var(--text-muted);
 	font-size: 14px;
-}
-
-@media (max-width: 768px) {
-	.certificate-page {
-		padding: 60px 20px;
-	}
-
-	.certificate-title {
-		font-size: 34px;
-	}
 }

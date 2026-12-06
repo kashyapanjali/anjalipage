@@ -1,29 +1,30 @@
 .admin {
-  min-height: calc(100vh - 80px);
-  padding: 60px 16px 80px;
-  background: radial-gradient(circle at top, #1d2440 0%, #070b16 60%);
+  min-height: calc(100vh - 86px);
+  padding: 40px 16px 80px;
+  background: transparent;
   display: flex;
   justify-content: center;
   align-items: flex-start;
-  font-family: "Arial", sans-serif;
+  font-family: var(--font-body);
 }
 
 .admin-card {
   width: 100%;
   max-width: 1100px;
-  background: rgba(12, 16, 27, 0.9);
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  background: var(--surface);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(16px);
   border-radius: 24px;
   padding: 40px;
-  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.55);
-  color: #f4f6fb;
+  box-shadow: var(--shadow-card);
+  color: var(--text-primary);
 }
 
 .admin-header {
   display: flex;
   justify-content: space-between;
   gap: 24px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid var(--border-subtle);
   padding-bottom: 24px;
   margin-bottom: 32px;
 }
@@ -32,19 +33,19 @@
   text-transform: uppercase;
   letter-spacing: 0.15em;
   font-size: 12px;
-  color: #8bb4ff;
+  color: var(--text-accent);
   margin-bottom: 6px;
 }
 
 .admin-header h2 {
   margin: 0;
   font-size: 32px;
-  color: #ffffff;
+  color: var(--text-primary);
 }
 
 .subtext {
   margin-top: 8px;
-  color: #b8bed3;
+  color: var(--text-secondary);
   max-width: 560px;
 }
 
@@ -85,8 +86,8 @@
 }
 
 .admin-section {
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: var(--surface-pill);
+  border: 1px solid var(--border-subtle);
   border-radius: 20px;
   padding: 24px;
   display: flex;
@@ -103,7 +104,7 @@
 
 .admin-section h3 {
   margin: 0;
-  color: #ffffff;
+  color: var(--text-primary);
 }
 
 .profile-card {
@@ -127,9 +128,9 @@
   text-align: center;
   padding: 10px 16px;
   border-radius: 12px;
-  background: rgba(139, 180, 255, 0.12);
-  border: 1px dashed rgba(255, 255, 255, 0.2);
-  color: #cdd5ec;
+  background: var(--tag-bg);
+  border: 1px dashed var(--border-strong);
+  color: var(--text-primary);
   cursor: pointer;
   position: relative;
 }
@@ -195,16 +196,16 @@
 .admin-skill-card,
 .admin-certificate-card {
   flex: 1 1 200px;
-  background: rgba(10, 14, 28, 0.6);
+  background: var(--surface);
   border-radius: 16px;
   padding: 16px;
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-subtle);
 }
 
 .admin-skill-card h4,
 .admin-certificate-card h4 {
   margin: 0 0 10px;
-  color: #8bb4ff;
+  color: var(--text-accent);
 }
 
 .admin-skill-card ul,
@@ -219,14 +220,14 @@
 
 .admin-skill-card li,
 .admin-certificate-card li {
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--surface-pill);
   padding: 6px 12px;
   border-radius: 999px;
   font-size: 13px;
 }
 
 .admin-certificate-card a {
-  color: #8bb4ff;
+  color: var(--link-color);
   text-decoration: none;
 }
 
@@ -272,16 +273,18 @@
   justify-content: center;
   align-items: center;
   padding: 20px;
-  z-index: 999;
+  z-index: 2000;
 }
 
 .modal-content {
   width: 100%;
   max-width: 420px;
-  background: #10152b;
+  background: var(--surface-solid);
+  color: var(--text-primary);
   border-radius: 24px;
   padding: 28px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
   display: flex;
   flex-direction: column;
   gap: 16px;
@@ -300,7 +303,7 @@
 .close-button {
   background: none;
   border: none;
-  color: #fff;
+  color: var(--text-primary);
   font-size: 28px;
   cursor: pointer;
   line-height: 1;
@@ -314,21 +317,21 @@
 }
 
 .field span {
-  color: #cdd5ec;
+  color: var(--text-secondary);
 }
 
 .field input,
 .field select {
   padding: 12px;
   border-radius: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  background: rgba(255, 255, 255, 0.03);
-  color: #fff;
+  border: 1px solid var(--input-border);
+  background: var(--input-bg);
+  color: var(--text-primary);
 }
 
 .field select option {
-  background-color: #10152b;
-  color: #ffffff;
+  background-color: var(--surface-solid);
+  color: var(--text-primary);
 }
 
 .field small {
@@ -466,8 +469,9 @@
     opacity: 0;
     transform: translate(-50%, -24px) scale(0.95);
   }
+
   to {
     opacity: 1;
     transform: translate(-50%, 0) scale(1);
   }
-}
+}

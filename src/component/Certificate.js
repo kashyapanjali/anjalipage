@@ -64,7 +64,7 @@ function Certificate() {
 
   if (loading) {
     return (
-      <div className="certificate-page">
+      <div className="certificate-page page-section">
         <Loader message="Loading certificates..." />
       </div>
     );
@@ -72,18 +72,20 @@ function Certificate() {
 
   if (error) {
     return (
-      <div className="certificate-page">
+      <div className="certificate-page page-section">
         <Loader variant="error" message={error} />
       </div>
     );
   }
 
   return (
-    <div className="certificate-page">
-      <div className="certificate-hero">
+    <section className="certificate-page page-section">
+      <div className="section-header">
         <p className="section-tag">Milestones</p>
-        <h1 className="certificate-title">Achievements</h1>
-        <p className="certificate-subtitle">
+        <h1 className="section-title">
+          Achievements &amp; <span className="gradient-text">Credentials</span>
+        </h1>
+        <p className="section-subtitle">
           Highlights of internships, coursework, and completion credentials that
           validate hands-on learning and domain expertise.
         </p>
@@ -113,7 +115,7 @@ function Certificate() {
           </div>
         ))}
       </div>
-    </div>
+    </section>
   );
 }
 

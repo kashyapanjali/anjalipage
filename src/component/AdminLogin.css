@@ -1,11 +1,11 @@
 .admin-login {
-  min-height: calc(100vh - 80px);
-  padding: 60px 16px;
-  background: radial-gradient(circle at top, #1f1f3c 0%, #050509 60%);
+  min-height: calc(100vh - 86px);
+  padding: 40px 16px 60px;
+  background: transparent;
   display: flex;
   justify-content: center;
   align-items: center;
-  font-family: "Arial", sans-serif;
+  font-family: var(--font-body);
 }
 
 .login-card {
@@ -13,19 +13,21 @@
   max-width: 520px;
   padding: 40px;
   border-radius: 28px;
-  background: rgba(10, 12, 22, 0.92);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.55);
-  color: #f7f7ff;
+  background: var(--surface);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(16px);
+  box-shadow: var(--shadow-card);
+  color: var(--text-primary);
 }
 
 .login-head h2 {
   margin: 4px 0 10px;
+  color: var(--text-primary);
 }
 
 .login-head .subtext {
   margin: 0;
-  color: #b9bfda;
+  color: var(--text-secondary);
 }
 
 .login-form {
